@@ -2,5 +2,7 @@
 
 ### 2️⃣ [컨벤션 및 깃 프로젝트 관리](https://github.com/cca-ffodregamdi/running-hi-back-v2/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%EA%B9%83-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC)
 
+### 3️⃣ [테스트 자동화와 Secrets 관리](https://github.com/cca-ffodregamdi/running-hi-back-v2/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94%EC%99%80-Secrets-%EA%B4%80%EB%A6%AC)
+
 
 
