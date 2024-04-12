@@ -4,7 +4,7 @@
 
 ### 3️⃣ [테스트 자동화와 Secrets 관리](https://github.com/cca-ffodregamdi/running-hi-back-v2/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%90%EB%8F%99%ED%99%94%EC%99%80-Secrets-%EA%B4%80%EB%A6%AC)
 
-### 4️⃣[데이터베이스 설계와 MySQL](https://github.com/cca-ffodregamdi/running-hi-back-v2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84%EC%99%80-MySQL)
+### 4️⃣ [데이터베이스 설계와 MySQL](https://github.com/cca-ffodregamdi/running-hi-back-v2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84%EC%99%80-MySQL)
 
 
 
