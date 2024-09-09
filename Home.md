@@ -6,5 +6,5 @@
 
 ### 4️⃣ [데이터베이스 설계와 MySQL](https://github.com/cca-ffodregamdi/running-hi-back-v2/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%84%A4%EA%B3%84%EC%99%80-MySQL)
 
-
+### 5️⃣ [Submodule Repository를 활용한 민감 정보 은닉]()
 
